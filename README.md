@@ -39,40 +39,48 @@ I enjoy learning new technologies and applying them to solve real-world problems
   </tr>
 </table>
 
-
 <br>
 
 ---
+
 ## `02. PROJECTS`
 
 <table>
   <tr>
-    <td width="100%">
+    <td width="100%" align="left">
 
 <h2>AI-Based Flood Detection & Road Safety System</h2>
 
-<img src="https://img.shields.io/badge/Status-In%20Progress-F4B942?style=flat-square">
+<img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square">
 <img src="https://img.shields.io/badge/Capstone-Team%20Project-7868E6?style=flat-square">
+<img src="https://img.shields.io/badge/Award-Grand%20Prize-D4A017?style=flat-square">
 
 <p>
-카메라 영상, 수위 센서 및 기상 데이터를 활용하여 터널·지하차도의 침수 위험을 감지하고,<br>
-위험 상황에 대응하기 위한 AI 기반 도로 안전 관리 시스템
+AI 비전 기반으로 터널·지하차도의 침수 위험도를 실시간으로 판단하고,<br>
+단계별 경보 및 LLM 기반 자동 보고서를 제공하는 도로 안전 관리 시스템
 </p>
 
 <h4>Tech Stack</h4>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
 <img src="https://img.shields.io/badge/YOLO-7868E6?style=flat-square">
+<img src="https://img.shields.io/badge/Ollama-333333?style=flat-square&logo=ollama&logoColor=white">
 <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white">
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+<img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white">
 <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white">
-<img src="https://img.shields.io/badge/LLM-8B8CFF?style=flat-square">
+<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square">
 
 <h4>My Contributions</h4>
 
 <ul>
-  <li>기상청 API 연동 및 강수량 데이터 수집 기능 구현</li>
-  <li>AI 학습 데이터셋 조사 및 시연용 하드웨어 구성 검토</li>
+  <li>수조 테스트베드 구축 및 AI 학습 데이터 수집</li>
+  <li>OpenCV 기반 영상처리 및 침수 위험도 분류 실험</li>
+  <li>YOLO Detect 학습 데이터 라벨링 및 모델 학습</li>
+  <li>Ollama 기반 LLM 자동 보고서 생성 및 최적화</li>
+  <li>관리자 로그인 화면 구현 및 React 대시보드 개선</li>
+  <li>기상청 API 호출 및 기상 데이터 처리</li>
 </ul>
 
 <br>
@@ -80,12 +88,12 @@ I enjoy learning new technologies and applying them to solve real-world problems
 <a href="https://github.com/yeon214/AI-Flood-Detection-System">
   <img src="https://img.shields.io/badge/View%20Project%20Details-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
+
+  </td>
   </tr>
 </table>
 
 <br>
-
-
 
 <table>
   <tr>
@@ -94,7 +102,7 @@ I enjoy learning new technologies and applying them to solve real-world problems
 <h2>OpenCV License Plate Recognition</h2>
 
 <img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square">
-<img src="https://img.shields.io/badge/Computer_Vision-Project-blue?style=flat-square">
+<img src="https://img.shields.io/badge/Computer%20Vision-Project-blue?style=flat-square">
 
 <p>
 OpenCV와 SVM을 활용한 차량 번호판 검출 프로젝트<br>
@@ -103,9 +111,9 @@ OpenCV와 SVM을 활용한 차량 번호판 검출 프로젝트<br>
 
 <h4>Tech Stack</h4>
 
-<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white">
-<img src="https://img.shields.io/badge/SVM-555555">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white">
+<img src="https://img.shields.io/badge/SVM-555555?style=flat-square">
 
 <h4>Key Features</h4>
 
@@ -115,14 +123,19 @@ OpenCV와 SVM을 활용한 차량 번호판 검출 프로젝트<br>
   <li>히스토그램 평활화 및 이진화 임계값 조정</li>
 </ul>
 
+<br>
+
 <a href="https://github.com/yeon214/opencv-license-plate-recognition">
-  <img src="https://img.shields.io/badge/VIEW_PROJECT_DETAILS-181717?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/View%20Project%20Details-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
+
+  </td>
   </tr>
 </table>
 
 <br>
 
+---
 
 ## `03. CERTIFICATIONS`
 
@@ -190,6 +203,9 @@ OpenCV와 SVM을 활용한 차량 번호판 검출 프로젝트<br>
 ## `06. AWARDS & ACTIVITIES`
 
 <h3>Achievements & Awards</h3>
+
+- 🏆 **콜라보 경진대회 최우수상**
+  - 2026년 11월 · AI 기반 침수 감지 및 도로 안전 관리 시스템
 
 - 🏆 **교내 코딩 사이트 전체 1위**
   - C++ 중심 알고리즘 문제 해결 · 약 2년간 1위 유지
