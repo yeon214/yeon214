@@ -51,7 +51,7 @@ I enjoy learning new technologies and applying them to solve real-world problems
 
 <h2>AI-Based Flood Detection & Road Safety System</h2>
 
-<img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square">
+<img src="https://img.shields.io/badge/Status-In%20Progress-F4B942?style=flat-square">
 <img src="https://img.shields.io/badge/Capstone-Team%20Project-7868E6?style=flat-square">
 <img src="https://img.shields.io/badge/Award-Grand%20Prize-D4A017?style=flat-square">
 
