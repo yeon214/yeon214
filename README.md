@@ -1,17 +1,15 @@
 
 <div align="center">
 
-# Seungyeon Shin.
+# Seungyeon Shin
 
-A developer who values practical problem-solving through technology.
-
-<br>
+### A developer who values practical problem-solving through technology
 
 ![AI & Automation](https://img.shields.io/badge/AI%20%26%20AUTOMATION-263746?style=for-the-badge)
 ![Database](https://img.shields.io/badge/DATABASE-526D82?style=for-the-badge)
 ![Security](https://img.shields.io/badge/SECURITY-71899B?style=for-the-badge)
 
-<sub>Dong-Eui University · Applied Software Engineering</sub>
+<sub>*Dong-Eui University · Applied Software Engineering*</sub>
 
 </div>
 
