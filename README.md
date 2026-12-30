@@ -71,9 +71,7 @@ AI 기반 침수 위험 감지 및 도로 안전 관리 시스템 개발
 
 ## 03. CERTIFICATIONS
 
-**AWS Certified Machine Learning Engineer – Associate**
-
-[View Credential →](https://www.credly.com/badges/a3e9089b-a2a5-4be5-af31-bb4f9fa40d69)
+📜 **AWS Certified Machine Learning Engineer – Associate** · [View Credential →](https://www.credly.com/badges/a3e9089b-a2a5-4be5-af31-bb4f9fa40d69)
 
 <br>
 
