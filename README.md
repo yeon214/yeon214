@@ -75,8 +75,8 @@ AI 기반 침수 위험 감지 및 도로 안전 관리 시스템 개발
 
 ## 04. ACHIEVEMENTS
 
-- 🏆 **캡스톤디자인 최우수상** · 2026
-- 🏆 **콜라보 프로젝트 경진대회 최우수상** · 2026
+- 🏆 **2026 교내 캡스톤디자인 경진대회 최우수상** — [View Award Certificate](./capstone-award-2026-public.pdf)
+- 🏆 **2026 교내 콜라보 프로젝트 경진대회 최우수상** — [View Award Certificate](./collaboration-2026-public.pdf)
 - 🏆 **교내 코딩 사이트 전체 1위 기록** · Algorithm & Problem Solving
 
 <details>
