@@ -1,17 +1,15 @@
 
 <div align="center">
 
-# Seungyeon Shin.
+# Seungyeon Shin
 
-A developer who values practical problem-solving through technology.
-
-<br>
+### A developer who values practical problem-solving through technology
 
 ![AI & Automation](https://img.shields.io/badge/AI%20%26%20AUTOMATION-263746?style=for-the-badge)
 ![Database](https://img.shields.io/badge/DATABASE-526D82?style=for-the-badge)
 ![Security](https://img.shields.io/badge/SECURITY-71899B?style=for-the-badge)
 
-<sub>Dong-Eui University · Applied Software Engineering</sub>
+<sub>*Dong-Eui University · Applied Software Engineering*</sub>
 
 </div>
 
@@ -71,16 +69,14 @@ AI 기반 침수 위험 감지 및 도로 안전 관리 시스템 개발
 
 ## 03. CERTIFICATIONS
 
-**AWS Certified Machine Learning Engineer – Associate**
-
-[View Credential →](https://www.credly.com/badges/a3e9089b-a2a5-4be5-af31-bb4f9fa40d69)
+📜 **AWS Certified Machine Learning Engineer – Associate** · [View Credential →](https://www.credly.com/badges/a3e9089b-a2a5-4be5-af31-bb4f9fa40d69)
 
 <br>
 
 ## 04. ACHIEVEMENTS
 
-- 🏆 **캡스톤디자인 최우수상** · 2026
-- 🏆 **콜라보 프로젝트 경진대회 최우수상** · 2026
+- 🏆 **2026 교내 캡스톤디자인 경진대회 최우수상** — [View Award Certificate](./capstone-award-2026-public.pdf)
+- 🏆 **2026 교내 콜라보 프로젝트 경진대회 최우수상** — [View Award Certificate](./collaboration-2026-public.pdf)
 - 🏆 **교내 코딩 사이트 전체 1위 기록** · Algorithm & Problem Solving
 
 <details>
